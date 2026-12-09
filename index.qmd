@@ -1,1 +1,10 @@
+---
+title: "drill41376"
+jupyter: python3
+format: html
+---
 
+```{python}
+import sys
+print("hello-drill-41376", sys.version)
+```
