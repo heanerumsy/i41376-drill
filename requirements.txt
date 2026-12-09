@@ -1,1 +1,2 @@
-
+jupyter
+git+https://github.com/heanerumsy/i41376-drill@main
